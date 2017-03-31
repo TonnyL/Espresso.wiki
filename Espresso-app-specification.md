@@ -6,7 +6,7 @@ The Espresso app let a user add, update, delete express packages and search the 
 The are 3 reasons that I choose this name:
 
 1. The pronunciation of 'Express'(AmE ɪkˈsprɛs) is much similar to 'Espresso'(AmE ɛˈsprɛsˌoʊ).
-2. As we all know, Espresso is a kind of coffee. I hope this app will make users feel comfortable just like drinking a cup of espresso and enjoy the lifetime rather than disturb.
+2. As we all know, Espresso is a kind of coffee. I hope this app will make users feel comfortable just like drinking a cup of espresso and enjoy the lifetime.
 3. As an Android developer, you may know that Espresso is a UI testing framework for Android. The name also means to pay tribute to it.
 
 ## User Interface
@@ -31,7 +31,7 @@ Shows a list with the packages' avatar, name, context text and refreshing time. 
 
 <img
 src="https://github.com/TonnyL/Espresso/wiki/images/home_menu.png"
-alt="Screenshot" width="320"/><img
+alt="Screenshot" width="320"/> <img
 src="https://github.com/TonnyL/Espresso/wiki/images/home_remove.png"
 alt="Screenshot" width="320"/>
 
@@ -89,7 +89,7 @@ Shows a list of options to let user make the app more suitable and easy to use. 
 
 <img
 src="https://github.com/TonnyL/Espresso/wiki/images/settings.png"
-alt="Screenshot" width="320"/><img
+alt="Screenshot" width="320"/> <img
 src="https://github.com/TonnyL/Espresso/wiki/images/about.png"
 alt="Screenshot" width="320"/>
 
@@ -98,7 +98,7 @@ alt="Screenshot" width="320"/>
 Shows a darker theme of all the screens above. It is **NOT** an independent screen.
 
 <img
-src="https://github.com/TonnyL/Espresso/wiki/images/search.png"
+src="https://github.com/TonnyL/Espresso/wiki/images/night_mode.png"
 alt="Screenshot" width="320"/>
 
 
