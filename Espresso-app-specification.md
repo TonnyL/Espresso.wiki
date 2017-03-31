@@ -1,5 +1,9 @@
 # The Espresso App
-The Espresso app let a user add, update, delete express packages and search the information of an express company. The user can add package by inputting the express sheet number manually or just scanning it. The added packages can be set as read or unread. When a package is refreshed, the app will push a notification to user. Launcher widget, day/night mode, app shortcut, etc... are provided.
+The Espresso app let a user add, update, delete express packages and search the information of an express company.
+
+The user can add package by inputting the express sheet number manually or just scanning it. The added packages can be set as read or unread. When a package is refreshed, the app will push a notification to user.
+
+Launcher widget, day/night mode, app shortcut, etc... are provided.
 
 ## Why Espresso
 
@@ -121,13 +125,13 @@ There are three levels of data persistence:
   Synchronization between layers is hard and depends on the case so it's out of
   the scope for the samples. The chosen sync implementation is very simple:
 
-    + In every get operation:
-       - Return cache if available, or
-       - return local copy if it exists, or
-       - return remote copy
-    + Every write/delete operation will simply:
-       - Update cache
-       - Update local
-       - Update remote
+  + In every get operation:
+     - Return cache if available, or
+     - return local copy if it exists, or
+     - return remote copy
+  + Every write/delete operation will simply:
+     - Update cache
+     - Update local
+     - Update remote
 
 Note there is no request to the network except a refresh is forced by the user.
