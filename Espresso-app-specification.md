@@ -101,6 +101,14 @@ Shows a darker theme of all the screens above. It is **NOT** an independent scre
 src="https://github.com/TonnyL/Espresso/wiki/images/night_mode.png"
 alt="Screenshot" width="320"/>
 
+### Launcher Screen
+
+Supports launcher widget and app shortcut.
+
+<img
+src="https://github.com/TonnyL/Espresso/wiki/images/launcher.png"
+alt="Screenshot" width="320"/>
+
 
 ## Data Sources
 
