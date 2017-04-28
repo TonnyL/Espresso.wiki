@@ -7,7 +7,7 @@ Launcher widget, day/night mode, app shortcut, etc... are provided.
 
 ## Why Espresso
 
-The are 3 reasons that I choose this name:
+There are 3 reasons that I choose this name:
 
 1. The pronunciation of 'Express'(AmE ɪkˈsprɛs) is much similar to 'Espresso'(AmE ɛˈsprɛsˌoʊ).
 2. As we all know, Espresso is a kind of coffee. I hope this app will make users feel comfortable just like drinking a cup of espresso and enjoy the lifetime.
